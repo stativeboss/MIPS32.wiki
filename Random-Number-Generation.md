@@ -1,0 +1,2 @@
+- Important in catching hidden bugs.
+- Also helps in performance analysis of chip architecture (but how exactly?).
