@@ -1,7 +1,7 @@
 Welcome to the MIPS32 wiki!
 # What do we mean when we say a 4kB memory (a 4 kilo byte memory)?
 
-<img src = "images/4kbyte mem.md">
+![4kbyte mem](https://user-images.githubusercontent.com/14873110/172384933-a2fe356a-7894-40f2-a746-e4e1f2c42e32.png)
 
 # How to model memory?
 In the industry, the memories are instantiated from a pre-designed module of a particular library. 
