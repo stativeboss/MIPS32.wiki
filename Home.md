@@ -1,7 +1,7 @@
 Welcome to the MIPS32 wiki!
 # What do we mean when we say a 4kB memory (a 4 kilo byte memory)?
 
-![](images/4kbyte mem)
+!.[.].(images/4kbyte mem.md)
 
 # How to model memory?
 In the industry, the memories are instantiated from a pre-designed module of a particular library. 
