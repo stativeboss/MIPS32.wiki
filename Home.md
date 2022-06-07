@@ -7,7 +7,8 @@ Welcome to the MIPS32 wiki!
 In the industry, the memories are instantiated from a pre-designed module of a particular library. 
 Alternatively, we can model memories as two-dimensional arrays:
 
-![[memory as array|600]]
+![memory as array](https://user-images.githubusercontent.com/14873110/172385337-a1cfda2e-da26-4374-9e61-e2dd3179e167.png)
+
 
 Example:
 ```verilog
@@ -37,7 +38,8 @@ endmodule
 # Single-port RAM with synchronous read/write
 Synchronous read/write means that reading and writing should happen in sync with the clock signal.
 
-![[singleportRAm|600]]
+![singleportRAm](https://user-images.githubusercontent.com/14873110/172385409-c3ac5857-3c0a-4d78-88ef-b87b74d53045.png)
+
 ```verilog
 module sngl_prtsyncRM (addr, clk, rd, wr, cs, data);
 input [2:0] addr;
@@ -85,7 +87,8 @@ endmodule
 
 Infact, we may even choose to realise a bi-directional bus using tri-state buffers:
 
-![[bidir_buff|650]]
+![bidir_buff](https://user-images.githubusercontent.com/14873110/172385496-561b4ab6-dad5-44b1-b339-8ae62f1d81c8.png)
+
 the code for which would be:
 ```verilog
 module tri_buff (wr, rd, data_in, data_out);
